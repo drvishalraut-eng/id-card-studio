@@ -256,6 +256,11 @@ textarea:focus-visible,
   text-transform: capitalize;
 }
 
+.topbar .btn.ghost {
+  color: #fff;
+  border-color: #AEB4BC;
+}
+
 /* Main content area below the top bar */
 .main {
   flex: 1;
@@ -416,6 +421,10 @@ textarea:focus-visible,
   text-transform: uppercase;
   letter-spacing: .04em;
   color: var(--text-muted);
+}
+
+#users-table th:last-child {
+  width: 200px;
 }
 
 .data-table td .btn {
