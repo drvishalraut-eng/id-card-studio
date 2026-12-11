@@ -62,6 +62,21 @@ re-fetch them (e.g. to bump a pinned version):
 python3 scripts/make_template.py
 ```
 
+### End-to-end tests
+
+Playwright tests in `e2e/` cover sign-in, the wizard (client, add
+employee, card preview) and the Users page. They need Go and Node 18+.
+Each run builds the app into a temp folder with clean data and serves it
+on port 18080.
+
+```sh
+npm install
+npx playwright install chromium   # first time only
+npm run test:e2e
+```
+
+Screenshots of any failing test land in `test-results/`.
+
 ## Running on a LAN
 
 On start, the server prints every LAN URL it's reachable at (one per
